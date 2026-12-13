@@ -70,41 +70,11 @@
 		available = {
 		}
 		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER }
-		offset = {
-            x = 3
-            y = 0
-            trigger = {
-                has_game_rule = {
-                    rule = obsolete_focus_branches_visibility
-                    option = HIDE
-                }
-                has_completed_focus = SIA_to_lay_the_bait
-            }
-        }
+ 
 
-        offset = {
-            x = 3
-            y = 0
-            trigger = {
-                has_game_rule = {
-                    rule = obsolete_focus_branches_visibility
-                    option = HIDE
-                }
-                has_completed_focus = SIA_the_midnight_meeting
-            }
-        }
+ 
 
-        offset = {
-            x = 3
-            y = 0
-            trigger = {
-                has_game_rule = {
-                    rule = obsolete_focus_branches_visibility
-                    option = HIDE
-                }
-                has_completed_focus = SIA_phibuns_premiership
-            }
-        }
+ 
 		completion_reward = {
 			SIA_increase_civilian_approval = yes
 			SIA_decrease_military_approval = yes
@@ -2094,17 +2064,7 @@
 		}
 
 
-		offset = {
-            x = 7
-            y = 0
-            trigger = {
-                has_game_rule = {
-                    rule = obsolete_focus_branches_visibility
-                    option = HIDE
-                }
-                has_completed_focus = SIA_to_lay_the_bait
-            }
-        }
+ 
 
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
@@ -5412,17 +5372,7 @@ custom_effect_tooltip = newline_tt
 		#allow_branch = {
 		#}
 
-        offset = {
-            x = 4
-            y = 0
-            trigger = {
-                has_game_rule = {
-                    rule = obsolete_focus_branches_visibility
-                    option = HIDE
-                }
-                has_completed_focus = SIA_phibuns_premiership
-            }
-        }
+ 
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
@@ -9792,17 +9742,7 @@ custom_effect_tooltip = newline_tt
 			}
 		}
 
-        offset = {
-            x = -9
-            y = 0
-            trigger = {
-                has_game_rule = {
-                    rule = obsolete_focus_branches_visibility
-                    option = HIDE
-                }
-                has_completed_focus = SIA_standing_our_ground
-            }
-        }
+ 
 
 		search_filters = { FOCUS_FILTER_MANPOWER }
 
@@ -10082,29 +10022,9 @@ custom_effect_tooltip = newline_tt
 				is_owned_by = ROOT
 			}
 		}
-        offset = {
-            x = -6
-            y = 0
-            trigger = {
-                has_game_rule = {
-                    rule = obsolete_focus_branches_visibility
-                    option = HIDE
-                }
-                has_completed_focus = SIA_reluctant_submission
-            }
-        }
+ 
 
-        offset = {
-            x = -8
-            y = 0
-            trigger = {
-                has_game_rule = {
-                    rule = obsolete_focus_branches_visibility
-                    option = HIDE
-                }
-                has_completed_focus = SIA_standing_our_ground
-            }
-        }
+ 
 
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_NAVY_XP }
 

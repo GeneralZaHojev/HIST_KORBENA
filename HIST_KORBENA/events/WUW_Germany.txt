@@ -2808,8 +2808,7 @@ country_event = {
 	}
 }
 
-<<<<<<< Updated upstream
-=======
+  
 # Germany demands the return of North Schleswig - event for DEN
 country_event = { 
 	id = wuw_GER_diplomacy.57
@@ -5665,8 +5664,7 @@ country_event = { #SOV rejects industrial relocation altogether
 		custom_effect_tooltip = GER_SOV_have_had_enough_tt
 	}
 }
-
->>>>>>> Stashed changes
+ 
 #German Trade Event to Romania
 country_event = { 
 	id = wuw_GER_diplomacy.111
@@ -6338,8 +6336,7 @@ country_event = {
 	}
 }
 
-<<<<<<< Updated upstream
-=======
+  
 
 ### MUTUAL GUARANTEES EVENTS ###
 
@@ -8572,8 +8569,7 @@ country_event = {
 		
 	}
 }
-
->>>>>>> Stashed changes
+ 
 ### REICHSKOMMISSARIAT EVENTS ###
 
 # A Leader for Belgien-Nordfrankreich - event for GER
@@ -13047,8 +13043,7 @@ country_event = {
 		}
 	}
 }
-<<<<<<< Updated upstream
-=======
+  
 
 
 ### CIVIL WAR EVENTS ###
@@ -13970,8 +13965,7 @@ country_event = {
 		
 	}
 }
-
->>>>>>> Stashed changes
+ 
 # Hans Krebs Recalled from the Soviet Union - event for GER 
 country_event = {
 	id = wuw_GER_legions.2
@@ -15513,8 +15507,7 @@ news_event = { #The Monroe Doctrine is dead
 	}
 }
 
-<<<<<<< Updated upstream
-=======
+  
 
 
 ##### REALPOLITIK EVENTS FOR DEMOCRATIC AND MONARHCIST GERMANY #####
@@ -20339,8 +20332,7 @@ country_event = {
 
 
 
-
->>>>>>> Stashed changes
+ 
 ##################################
 ### INTEGRATE PUPPET ECONOMIES ###
 ##################################
@@ -20445,8 +20437,7 @@ country_event = {
 	}
 }
 
-<<<<<<< Updated upstream
-=======
+  
 country_event = {
 	id = wuw_GER_uncertain_future.01
 	title = wuw_GER_uncertain_future.01.t
@@ -20646,8 +20637,7 @@ country_event = { #Spartacus leader election
 
 
 
-
->>>>>>> Stashed changes
+ 
 ###### NEWS EVENTS #######
 
 # A Question of Horthy's Loyalty - event for GER

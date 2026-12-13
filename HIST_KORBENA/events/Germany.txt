@@ -6527,8 +6527,7 @@ country_event = {
 	}
 }
 
-<<<<<<< Updated upstream
-=======
+  
 ### Oster Conspiracy
 
 # Conspiracy Begins!
@@ -7769,8 +7768,7 @@ country_event = {
 		#add_ideas = elyesa_bazna
 	}
 }
-
->>>>>>> Stashed changes
+ 
 # German-Soviet Treaty (Soviets)
 country_event = {
 	id = germany.75
