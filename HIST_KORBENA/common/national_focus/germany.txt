@@ -1058,50 +1058,142 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_HISTORICAL }
 
 		completion_reward = {
-			custom_effect_tooltip = GER_autobahn_tt
-			hidden_effect = {
-				64 = {
-					if = {
-						limit = { is_controlled_by = ROOT }
-						add_building_construction = {
-							type = infrastructure
-							level = 5
-							instant_build = yes
-						}
+			if = {
+				limit = {
+					64 = {
+						
+							infrastructure < 5
+											
 					}
-				}
-				59 = {
-					if = {
-						limit = { is_controlled_by = ROOT }
+					59 = {
 
-						add_building_construction = {
-							type = infrastructure
-							level = 5
-							instant_build = yes
+							infrastructure < 5 
+						
+					}
+					60 = {
+
+							infrastructure < 5 
+						
+					}
+					54 = {
+						
+							infrastructure < 5 
+						
+					}
+				}
+				custom_effect_tooltip = GER_autobahn_tt
+				hidden_effect = {
+					64 = {
+						if = {
+							limit = { is_controlled_by = ROOT }
+							add_building_construction = {
+								type = infrastructure
+								level = 5
+								instant_build = yes
+							}
+						}
+					}
+					59 = {
+						if = {
+							limit = { is_controlled_by = ROOT }
+
+							add_building_construction = {
+								type = infrastructure
+								level = 5
+								instant_build = yes
+							}
+						}
+					}
+					60 = {
+						if = {
+							limit = { is_controlled_by = ROOT }
+							add_building_construction = {
+								type = infrastructure
+								level = 5
+								instant_build = yes
+							}
+						}
+					}
+					54 = {
+						if = {
+							limit = { is_controlled_by = ROOT }
+							add_building_construction = {
+								type = infrastructure
+								level = 5
+								instant_build = yes
+							}
 						}
 					}
 				}
-				60 = {
-					if = {
-						limit = { is_controlled_by = ROOT }
+			}
+
+			else = {
+				custom_override_tooltip = {
+					tooltip = GER_autobahn_fallback_tt
+					random_core_state = {
+						limit = {
+							
+								infrastructure < 5
+							
+						}
 						add_building_construction = {
 							type = infrastructure
-							level = 5
+							level = 1
 							instant_build = yes
 						}
+						set_state_flag = GER_autobahn_built
 					}
-				}
-				54 = {
-					if = {
-						limit = { is_controlled_by = ROOT }
+					random_core_state = {
+						limit = {
+							
+								infrastructure < 5
+							
+							NOT = {
+								has_state_flag = GER_autobahn_built
+							}
+						}
 						add_building_construction = {
 							type = infrastructure
-							level = 5
+							level = 1
 							instant_build = yes
 						}
+						set_state_flag = GER_autobahn_built
+					}
+					random_core_state = {
+						limit = {
+							
+								infrastructure < 5
+							
+							NOT = {
+								has_state_flag = GER_autobahn_built
+							}
+						}
+						add_building_construction = {
+							type = infrastructure
+							level = 1
+							instant_build = yes
+						}
+						set_state_flag = GER_autobahn_built
+					}
+					random_core_state = {
+						limit = {
+							
+								infrastructure < 5
+							
+							NOT = {
+								has_state_flag = GER_autobahn_built
+							}
+						}
+						add_building_construction = {
+							type = infrastructure
+							level = 1
+							instant_build = yes
+						}
+						set_state_flag = GER_autobahn_built
 					}
 				}
-			}		
+			}
+					
 		}
 	}
 	
@@ -1439,14 +1531,13 @@ focus_tree = {
 				63 = { #Hinterpommern
 					state_is_fully_controlled_by_ROOT_or_subject = yes
 				}
-<<<<<<< Updated upstream
 				797 = { #Bdgosh
 					state_is_fully_controlled_by_ROOT_or_subject = yes
 				}
-				798 = { #Gdynia
-=======
-				797 = { #Gdynia
->>>>>>> Stashed changes
+				798 = { #Gdynia 
+					state_is_fully_controlled_by_ROOT_or_subject = yes
+				}
+				797 = { #Gdynia 
 					state_is_fully_controlled_by_ROOT_or_subject = yes
 				}
 				85 = { #Danzig
@@ -1494,17 +1585,13 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-<<<<<<< Updated upstream
-					797 = { #Bdgosh
-=======
 					797 = { #Gdynia
->>>>>>> Stashed changes
 						infrastructure < 5
 						state_is_fully_controlled_by_ROOT_or_subject = yes
 					}
 				}
 				797 = { 
-<<<<<<< Updated upstream
+ 
 					add_building_construction = {
 						type = infrastructure
 						level = 1
@@ -1519,9 +1606,7 @@ focus_tree = {
 						state_is_fully_controlled_by_ROOT_or_subject = yes
 					}
 				}
-				798 = { 
-=======
->>>>>>> Stashed changes
+				798 = {   
 					add_building_construction = {
 						type = infrastructure
 						level = 1
@@ -1550,11 +1635,10 @@ focus_tree = {
 					63 = { #Hinterpommern
 						state_is_fully_controlled_by_ROOT_or_subject = yes
 					}
-<<<<<<< Updated upstream
-					85 = { #Danzig
-=======
-					797 = { #Gdynia
->>>>>>> Stashed changes
+					85 = { #Danzig 
+						state_is_fully_controlled_by_ROOT_or_subject = yes
+					}
+					797 = { #Gdynia 
 						state_is_fully_controlled_by_ROOT_or_subject = yes
 					}
 					797 = { #Bdgosh
@@ -5643,6 +5727,7 @@ focus_tree = {
 					}
 				}
 			}
+			
 			else = {
 				mio:GER_messerschmitt_organization = {
 					add_mio_size = 1
@@ -5910,17 +5995,10 @@ focus_tree = {
 					142 = { #Vestlandet
 						state_is_fully_controlled_by_ROOT_or_subject = yes
 					}
-<<<<<<< Updated upstream
 					1017 = { #Agder
 						state_is_fully_controlled_by_ROOT_or_subject = yes
 					}
-					1020 = { #Telemark
-=======
-					1017 = { #Nordland
-						state_is_fully_controlled_by_ROOT_or_subject = yes
-					}
-					1020 = { #Agder
->>>>>>> Stashed changes
+					1020 = { #Telemark 
 						state_is_fully_controlled_by_ROOT_or_subject = yes
 					}
 					110 = { #Oslo
@@ -6920,7 +6998,7 @@ focus_tree = {
 							fixed_ship_deck_slot_1 = ship_deck_space
 							fixed_ship_deck_slot_2 = ship_deck_space
 							fixed_ship_anti_air_slot = ship_anti_air_1
-							fixed_ship_engine_slot = carrier_ship_engine_3
+							fixed_ship_engine_slot = carrier_ship_engine_2
 							fixed_ship_secondaries_slot = empty
 							front_1_custom_slot = ship_deck_space
 						}
@@ -6951,7 +7029,7 @@ focus_tree = {
 							fixed_ship_deck_slot_1 = ship_deck_space
 							fixed_ship_deck_slot_2 = ship_deck_space
 							fixed_ship_anti_air_slot = ship_anti_air_2
-							fixed_ship_engine_slot = carrier_ship_engine_2
+							fixed_ship_engine_slot = carrier_ship_engine_3
 							fixed_ship_secondaries_slot = empty
 							front_1_custom_slot = ship_deck_space
 							mid_1_custom_slot = ship_deck_space
@@ -7532,10 +7610,8 @@ focus_tree = {
 					is_coastal = yes 
 					naval_base < 10
 					OR = { #Atlantic Islands from Greenland to Cape Verde
-<<<<<<< Updated upstream
-						state = 101
-=======
->>>>>>> Stashed changes
+ 
+						state = 101  
 						state = 100
 						state = 101
 						state = 874
@@ -8216,37 +8292,23 @@ focus_tree = {
 		cost = 5
 
 		bypass = {
-<<<<<<< Updated upstream
+ 
 			42 = { is_demilitarized_zone = no } #RHINELAND
 			51 = { is_demilitarized_zone = no } #MOSSELLAND
 			801 = { is_demilitarized_zone = no } #BADEN
 			799 = { is_demilitarized_zone = no } #RHINELAND
-			800 = { is_demilitarized_zone = no } #BADEN
-=======
-			799 = { is_demilitarized_zone = no } #Ессен
-			51 = { is_demilitarized_zone = no } #Кельн
-			42 = { is_demilitarized_zone = no } #Мозель
-			800 = { is_demilitarized_zone = no } #Саар
-			801 = { is_demilitarized_zone = no } #BADEN
->>>>>>> Stashed changes
+			800 = { is_demilitarized_zone = no } #BADEN 
 		}
 
 		available = {
 			is_subject = no
 			has_government = fascism
-<<<<<<< Updated upstream
+ 
 			42 = { is_fully_controlled_by = ROOT } #RHINELAND
 			51 = { is_fully_controlled_by = ROOT } #MOSSELLAND
 			801 = { is_fully_controlled_by = ROOT } #BADEN
 			799 = { is_fully_controlled_by = ROOT } #MOSSELLAND
 			800 = { is_fully_controlled_by = ROOT } #BADEN
-=======
-			799 = {  is_fully_controlled_by = ROOT  } #Ессен
-			51 = { is_fully_controlled_by = ROOT  } #Кельн
-			42 = {  is_fully_controlled_by = ROOT  } #Мозель
-			800 = {  is_fully_controlled_by = ROOT  } #Саар
-			801 = {  is_fully_controlled_by = ROOT  } #BADEN
->>>>>>> Stashed changes
 		}
 		
 		ai_will_do = {
@@ -8257,19 +8319,12 @@ focus_tree = {
 
 		completion_reward = {
 
-<<<<<<< Updated upstream
+ 
 			42 = { set_demilitarized_zone = no }
 			51 = { set_demilitarized_zone = no }
 			801 = { set_demilitarized_zone = no }
 			799 = { set_demilitarized_zone = no }
-			800 = { set_demilitarized_zone = no }
-=======
-			799 = { set_demilitarized_zone = no } #Ессен
-			51 = { set_demilitarized_zone = no } #Кельн
-			42 = { set_demilitarized_zone = no } #Мозель
-			800 = { set_demilitarized_zone = no } #Саар
-			801 = { set_demilitarized_zone = no } #BADEN
->>>>>>> Stashed changes
+			800 = { set_demilitarized_zone = no }  
 			set_global_flag = rhineland_remilitarized
 			custom_effect_tooltip = GER_rhineland_ultimatum
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -8307,63 +8362,13 @@ focus_tree = {
 		icon = GFX_focus_intervention_spain_nationalists
 		prerequisite = { focus = GER_remilitarize_the_rhineland }
 
-		offset = {
-			x = -25
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_oppose_hitler_ww
-			}
-		}
-		offset = {
-			x = -28
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_oppose_hitler
-			}
-		}
-		offset = {
-			x = -5
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_monarchist_sentiment
-			}
-		}
+ 
+ 
+ 
 
-		offset = {
-			x = -10
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_start_the_proletarian_revolution
-			}
-		}
+ 
 
-		offset = {
-			x = -7
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_reestablish_free_elections
-			}
-		}
+ 
 
 		x = -11
 		y = 2
@@ -8377,8 +8382,9 @@ focus_tree = {
 				limit = {
 					NOT = { has_dlc = "La Resistance" }
 				}
-				any_other_country = {
-					original_tag = SPR
+				any_other_country_with_original_tag_of = {
+					exists = yes
+					target = {SPR}
 					has_government = fascism
 					has_volunteers_amount_from = {
 						tag = ROOT
@@ -8433,7 +8439,7 @@ focus_tree = {
 			}
 		}
 	}
-
+	
 	focus = {
 		id = civil_war_experience
 
@@ -8472,6 +8478,82 @@ focus_tree = {
 				track = fighter_aircraft
 			}
 
+		}
+	}
+	
+	focus = {
+		id = GER_heed_von_neuraths_concerns #Von Neurath
+		icon = GFX_focus_GER_heed_von_neuraths_concerns
+		prerequisite = { focus = GER_remilitarize_the_rhineland }
+		mutually_exclusive = { focus = GER_reorganize_the_wehrmacht }
+		x = -10
+		y = 1
+		relative_position_id = GER_remilitarize_the_rhineland
+		cost = 5
+		available = {
+		}
+		allow_branch = {
+			always = no
+		}
+
+		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
+
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = konstantin_von_neurath
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = {
+				localization_key = remove_character_as_tt
+				CHARACTER = GER_joachim_von_ribbentrop
+				ROLE = political_advisor
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			if = {
+				limit = {
+					has_country_leader_with_trait = GER_der_fuhrer
+				}
+				random_character = {
+					limit = {
+						is_country_leader = yes
+					}
+					swap_country_leader_traits = {
+						remove = GER_der_fuhrer
+						add = GER_der_fuhrer_neurath
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_leader_with_trait = GER_der_fuhrer_fuhrerprinzip
+				}
+				random_character = {
+					limit = {
+						is_country_leader = yes
+					}
+					swap_country_leader_traits = {
+						remove = GER_der_fuhrer_fuhrerprinzip
+						add = GER_der_fuhrer_fuhrerprinzip_neurath
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_completed_focus = GER_fuhrerprinzip
+				}
+				add_country_leader_trait = GER_der_fuhrer_fuhrerprinzip_neurath
+			}
+			else = {
+				add_country_leader_trait = GER_der_fuhrer_neurath
+			}
 		}
 	}
 
@@ -8571,7 +8653,7 @@ focus_tree = {
 				add_country_leader_trait = GER_der_fuhrer_fuhrerprinzip_wehrmacht
 			}
 			else = {
-<<<<<<< Updated upstream
+ 
 				add_country_leader_trait = GER_der_fuhrer_neurath
 			}
 		}
@@ -8601,46 +8683,6 @@ focus_tree = {
 					idea = GER_strengthened_supply_lines_ns
 					days = 730
 				}
-			}
-		}
-	}
-	
-	focus = {
-		id = GER_prepare_for_the_next_blockade_ww
-		icon = GFX_goal_generic_navy_cruiser
-		prerequisite = { focus = GER_war_preparations }
-
-		x = 0
-		y = 2
-		relative_position_id = GER_war_preparations
-		cost = 10
-		available = {
-			is_subject = no
-			has_war = no
-		}
-
-		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT }
-
-		completion_reward = {
-			add_war_support = 0.05
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			add_timed_idea = {
-				idea = GER_prepare_for_the_next_blockade_got
-				days = 545
-			}
-			
-			custom_effect_tooltip = generic_skip_one_line_tt
-			
-			add_equipment_to_stockpile = { 
-				type = convoy_1
-				amount = 50
-				producer = ROOT
-			}			
-			add_equipment_to_stockpile = {
-				type = train_equipment
-				amount = 25
 			}
 		}
 	}
@@ -9026,10 +9068,8 @@ focus_tree = {
 				create_wargoal = {
 					type = annex_everything
 					target = CZE
-				}
-=======
-				add_country_leader_trait = GER_der_fuhrer_wehrmacht
->>>>>>> Stashed changes
+				} 
+				add_country_leader_trait = GER_der_fuhrer_wehrmacht 
 			}
 		}
 	}
@@ -9075,23 +9115,14 @@ focus_tree = {
 					}
 				}
 				GER = {
-<<<<<<< Updated upstream
+ 
 					owns_state = 4
 					owns_state = 152
 					owns_state = 153
 					owns_state = 998
 					owns_state = 853
 					owns_state = 852
-					owns_state = 882
-=======
-					owns_state = 4#
-					owns_state = 152#
-					owns_state = 153#
-					owns_state = 998
-					owns_state = 882
-					owns_state = 852
-					owns_state = 853
->>>>>>> Stashed changes
+					owns_state = 882 
 				}
 			}
 		}
@@ -9176,7 +9207,7 @@ focus_tree = {
 					AUS = {
 						has_civil_war = no
 						OR = {
-<<<<<<< Updated upstream
+ 
 							owns_state = 4
 							owns_state = 152
 							owns_state = 153
@@ -9184,15 +9215,6 @@ focus_tree = {
 							owns_state = 853
 							owns_state = 852
 							owns_state = 882
-=======
-							owns_state = 4#
-							owns_state = 152#
-							owns_state = 153#
-							owns_state = 998
-							owns_state = 882
-							owns_state = 852
-							owns_state = 853
->>>>>>> Stashed changes
 						}
 					}
 				}
@@ -9247,23 +9269,21 @@ focus_tree = {
 						original_tag = AUS
 						has_civil_war = yes
 						OR = {
-<<<<<<< Updated upstream
+ 
 							owns_state = 4
 							owns_state = 152
 							owns_state = 153
 							owns_state = 998
 							owns_state = 853
 							owns_state = 852
-							owns_state = 882
-=======
+							owns_state = 882 
 							owns_state = 4#
 							owns_state = 152#
 							owns_state = 153#
 							owns_state = 998
 							owns_state = 882
 							owns_state = 852
-							owns_state = 853
->>>>>>> Stashed changes
+							owns_state = 853 
 						}
 						
 					}
@@ -9377,11 +9397,22 @@ focus_tree = {
 						}
 					}
 				}
-<<<<<<< Updated upstream
-				add_state_core = 853
-=======
-				add_state_core = 882
->>>>>>> Stashed changes
+				add_state_core = 882 
+			}
+			IF = {
+				limit = {
+					853 = {
+						owner = {
+							NOT = {
+								tag = AUS
+							}
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				add_state_core = 853 
 			}
 			IF = {
 				limit = {
@@ -9400,11 +9431,8 @@ focus_tree = {
 			}
 			IF = {
 				limit = {
-<<<<<<< Updated upstream
-					976 = {
-=======
-					853 = {
->>>>>>> Stashed changes
+ 
+					998 = {
 						owner = {
 							NOT = {
 								tag = AUS
@@ -9415,15 +9443,27 @@ focus_tree = {
 						}
 					}
 				}
-<<<<<<< Updated upstream
-				add_state_core = 882
-=======
-				add_state_core = 853
+				add_state_core = 998
+			}
+			IF = {
+				limit = {
+ 
+					997 = {
+						owner = {
+							NOT = {
+								tag = AUS
+							}
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+				}
+				add_state_core = 997
 			}
 			
 			hidden_effect = {
-				set_country_flag = GER_anschluss_complete
->>>>>>> Stashed changes
+				set_country_flag = GER_anschluss_complete 
 			}
 		}
 	}
@@ -10036,11 +10076,8 @@ focus_tree = {
 								tag = ROOT
 							}
 						}
-<<<<<<< Updated upstream
-					}
-=======
-					}	
->>>>>>> Stashed changes
+ 
+					} 
 					74 = { #SOUTH SUDETENLAND
 						controller = {
 							OR = {
@@ -10153,30 +10190,30 @@ focus_tree = {
 				if = { # HOL has formed EU and CZE is part of it - Alt-hist
 					limit = {
 						CZE = {
-							is_in_faction_with = HOL
 							is_subject = no
+							is_in_faction = yes
+							is_faction_leader = no
+							# faction_leader = {	#theres an event option for this
+							# 	NOT = {
+							# 		has_war_with = ROOT
+							# 	}
+							# }
 						}
-						HOL = {
-							has_completed_focus = HOL_foundations_for_a_european_union
-							is_faction_leader = yes
-							is_subject = no
-							exists = yes
-						}
-						NOT = { has_war_with = HOL }
-						NOT = { has_war_with = FRA }
-						OR = {
-							HUN = {
-								NOT = {
-									has_completed_focus = HUN_protect_czechoslovakia #DOD only
-								}
-							}
-							CZE = {
-								has_country_flag = HUN_AH_CZE_refused
-							}
-						}
+						# OR = {
+						# 	HUN = {
+						# 		NOT = {
+						# 			has_completed_focus = HUN_protect_czechoslovakia #DOD only
+						# 		}
+						# 	}
+						# 	CZE = {
+						# 		has_country_flag = HUN_AH_CZE_refused
+						# 	}
+						# }
 					}
-					HOL = {
-						country_event = germany.40
+					CZE = {
+						faction_leader = {
+							country_event = germany.40
+						}
 					}
 				}
 				else_if = { #THIS IS THE HISTORICAL OUTCOME THAT SHOULD HAPPEN ON HISTORICAL - HISTORICAL HERE!! 
@@ -10256,6 +10293,7 @@ focus_tree = {
 						}
 						CZE = {
 							NOT = {
+								has_guaranteed = ROM
 								is_subject_of = ROM
 							}
 						}
@@ -10354,15 +10392,13 @@ focus_tree = {
 					has_government = fascism
 				}
 			}
-<<<<<<< Updated upstream
-			owns_state = 69
-=======
+ 
+			owns_state = 69 
 			OR = {
 				owns_state = 69
 				owns_state = 74
 			}
-			
->>>>>>> Stashed changes
+			 
 		}
 
 		ai_will_do = {
@@ -10592,13 +10628,8 @@ focus_tree = {
 				}
 				add_state_claim = 9
 				add_state_claim = 75
-<<<<<<< Updated upstream
 				add_state_claim = 881
-				add_state_claim = 880
-=======
-				add_state_claim = 880
-				add_state_claim = 881
->>>>>>> Stashed changes
+				add_state_claim = 880 
 				create_wargoal = {
 					type = annex_everything
 					target = CZE
@@ -10826,12 +10857,12 @@ focus_tree = {
 				tooltip = GER_an_invincible_army_trigger
 				OR = {
 					num_subjects > 5
-					check_variable = { GER_occupied_states_europe > 49 }
+					check_variable = { GER_occupied_states_europe > 30 }
 				}
 			}
 			custom_trigger_tooltip = { 
 				tooltip = GER_the_supreme_leader_trigger
-				check_variable = { GER_capitulated_major_countries > 2 }
+				check_variable = { GER_capitulated_major_countries > 1 }
 			}
 		}
 
@@ -10888,18 +10919,20 @@ focus_tree = {
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = GER_improve_national_spirit_tooltip
-				OR = {
-					GER = { controls_state = 126 }
-					any_other_country = {
-						is_in_faction_with = GER
-						controls_state = 126
+				126 = {
+					controller = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
 					}
 				}
-				OR = {
-					GER = { controls_state = 16 }
-					any_other_country = {
-						is_in_faction_with = GER
-						controls_state = 16
+				16 = {
+					controller = {
+						OR = {
+							tag = GER
+							is_in_faction_with = GER
+						}
 					}
 				}
 			}
@@ -11291,13 +11324,11 @@ focus_tree = {
 			}
 
 			add_state_claim = 39
-<<<<<<< Updated upstream
+ 
 			add_state_claim = 102
-			add_state_claim = 886
-=======
+			add_state_claim = 886 
 			add_state_claim = 850
-			add_state_claim = 102
->>>>>>> Stashed changes
+			add_state_claim = 102 
 			add_state_claim = 736
 			add_state_claim = 886
 
@@ -11905,7 +11936,7 @@ focus_tree = {
 				}
 			}
 		}
-<<<<<<< Updated upstream
+ 
 		
 		available = {
 			is_subject = no
@@ -11936,9 +11967,7 @@ focus_tree = {
 			}
 		}
 
-		search_filters = { FOCUS_FILTER_ANNEXATION }
-=======
->>>>>>> Stashed changes
+		search_filters = { FOCUS_FILTER_ANNEXATION }  
 
 		search_filters = { FOCUS_FILTER_HISTORICAL FOCUS_FILTER_POLITICAL }
 	
@@ -12139,7 +12168,9 @@ focus_tree = {
 			ROM = {
 				fascism > 0.35
 				has_full_control_of_state = 46
-				NOT = { has_war_with = ROOT }
+				NOT = {
+					has_war_with = ROOT
+				}
 				OR = {
 					is_in_faction = no
 					is_in_faction_with = ROOT
@@ -12154,29 +12185,157 @@ focus_tree = {
 		completion_reward = {
 
 			ROM = {
-				country_event = { 
-					id = wuw_GER_diplomacy.111 
-					days = 2 
+				if = {
+					limit = {
+						has_dlc = "To The Bitter End"
+						has_completed_focus = ROM_romanian_axis_membership
+						is_in_faction_with = ROOT
+					}
+					country_event = {
+						id = BA_romania_german_four_year_plan.41
+						days = 2
+					}
+				}
+				else_if = { # ROM asked to join but is not in the faction, e.g. we declined in BA_romania_german_four_year_plan.100
+					limit = {
+						has_dlc = "To The Bitter End"
+						has_completed_focus = ROM_romanian_axis_membership
+					}
+					country_event = {
+						id = wuw_GER_diplomacy.111
+						days = 2
+					}
+				}
+				else_if = {
+					limit = {
+						has_dlc = "To The Bitter End"
+						AND = {
+							NOT = {
+								is_in_faction_with = ROOT
+							}
+						}
+					}
+					set_country_flag = ROM_four_year_plan_initiate_GER
+					country_event = {
+						id = BA_romania_german_four_year_plan.102
+						days = 2
+					}
+				}
+				else_if = {
+					limit = {
+						has_dlc = "To The Bitter End"
+					}
+					country_event = { 
+						id = wuw_GER_diplomacy.111 
+						days = 2 
+					}
+				}
+				else = {
+					country_event = { 
+						id = wuw_GER_diplomacy.111 
+						days = 2 
+					}
 				}
 			}
 
 			custom_effect_tooltip = if_they_accept_tt
 			effect_tooltip = {
-				ROM = {
-					add_ideas = GER_development_of_economic_relations_ns
-					custom_effect_tooltip = generic_skip_one_line_tt
-					add_opinion_modifier = {
-						target = ROOT
-						modifier = GER_trading_partners
+				if = {
+					limit = {
+						has_dlc = "To The Bitter End"
+						ROM = {
+							has_completed_focus = ROM_romanian_axis_membership
+							is_in_faction_with = ROOT
+						}
 					}
-					add_opinion_modifier = {
-						target = ROOT
-						modifier = GER_align_romania
-					}	
-					custom_effect_tooltip = generic_skip_one_line_tt
-					add_ideas = GER_align_romania
+					ROM = {
+						give_resource_rights = {
+							receiver = GER
+							state = 46
+							resources = { oil }
+						}
+						add_tech_bonus = {
+							name = ROM_romanian_axis_membership
+							ahead_reduction = 1
+							uses = 2
+							category = synth_resources
+						}
+						add_offsite_building = {
+							type = industrial_complex
+							level = 2
+						}
+					}
 				}
-				custom_effect_tooltip = war_will_cancel_deal_tt
+				else_if = {
+					limit = {
+						has_dlc = "To The Bitter End"
+						AND = {
+							ROM = {
+								NOT = {
+									is_in_faction_with = ROOT
+									has_completed_focus = ROM_romanian_axis_membership
+								}
+							}
+						}
+					}
+					ROM = {
+						give_resource_rights = {
+							receiver = GER
+							state = 46
+							resources = { oil }
+						}
+						add_tech_bonus = {
+							name = ROM_romanian_axis_membership
+							ahead_reduction = 1
+							uses = 2
+							category = synth_resources
+						}
+						add_offsite_building = {
+							type = industrial_complex
+							level = 2
+						}
+					}
+					custom_effect_tooltip = generic_skip_one_line_tt
+					custom_effect_tooltip = ROM_counter_proposal_tip_tt
+				}
+				else_if = {
+					limit = {
+						has_dlc = "To The Bitter End"
+
+					}
+					ROM = {
+						add_ideas = GER_development_of_economic_relations_ns
+						custom_effect_tooltip = generic_skip_one_line_tt
+						add_opinion_modifier = {
+							target = ROOT
+							modifier = GER_trading_partners
+						}
+						add_opinion_modifier = {
+							target = ROOT
+							modifier = GER_align_romania
+						}	
+						custom_effect_tooltip = generic_skip_one_line_tt
+						add_ideas = GER_align_romania
+					}
+					custom_effect_tooltip = war_will_cancel_deal_tt
+				}
+				else = {
+					ROM = {
+						add_ideas = GER_development_of_economic_relations_ns
+						custom_effect_tooltip = generic_skip_one_line_tt
+						add_opinion_modifier = {
+							target = ROOT
+							modifier = GER_trading_partners
+						}
+						add_opinion_modifier = {
+							target = ROOT
+							modifier = GER_align_romania
+						}	
+						custom_effect_tooltip = generic_skip_one_line_tt
+						add_ideas = GER_align_romania
+					}
+					custom_effect_tooltip = war_will_cancel_deal_tt
+				}
 			}
 
 		}
@@ -12385,7 +12544,6 @@ focus_tree = {
 		alternate_icon = GFX_focus_GER_operation_wesserubung_historical
 
 		prerequisite = { focus = GER_danzig_or_war }
-		mutually_exclusive = { focus = GER_utilize_the_nordliche_gesellschaft }
 		x = -1
 		y = 2
 		relative_position_id = GER_danzig_or_war
@@ -12519,7 +12677,7 @@ focus_tree = {
 			custom_effect_tooltip = GER_weserubung_tt
 		}
 	}
-	
+
 
 	focus = {
 		id = GER_war_with_france
@@ -12720,8 +12878,8 @@ focus_tree = {
 			}
 			else_if = {
 				limit = {
-					any_country = {
-						original_tag = FRA
+					any_country_with_original_tag = {
+						original_tag_to_check = FRA
 						exists = yes
 					}
 				}
@@ -12731,8 +12889,8 @@ focus_tree = {
 			}
 			if = {
 				limit = {
-					any_country = {
-						original_tag = LUX
+					any_country_with_original_tag = {
+						original_tag_to_check = LUX
 						exists = yes
 					}
 				}
@@ -12743,7 +12901,7 @@ focus_tree = {
 		}
 	}
 	
-<<<<<<< Updated upstream
+ 
 	focus = {
 		id = GER_operation_tannenbaum
 		icon = GFX_focus_attack_switzerland
@@ -12826,9 +12984,7 @@ focus_tree = {
 				days = 180
 			}
 		}
-	}
-=======
->>>>>>> Stashed changes
+	}  
 	
 	focus = {
 		id = GER_the_swiss_gold
@@ -12969,6 +13125,7 @@ focus_tree = {
 			modifier = {
 				factor = 0
 				OR = {
+					surrender_progress > 0.05
 					has_government = democratic
 					has_government = communism
 				}
@@ -13574,7 +13731,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = GER_anti_comintern_pact
 		cost = 10
-<<<<<<< Updated upstream
+ 
 		
 		bypass = {
 			OR = {
@@ -13620,12 +13777,10 @@ focus_tree = {
 			controls_state = 998
 			has_army_manpower = { size > 749999 } #ca 80 div
 		}
-
-=======
+ 
 
 		cancel_if_invalid = yes
-
->>>>>>> Stashed changes
+ 
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -13670,7 +13825,7 @@ focus_tree = {
 					target = GER 
 					modifier = GER_demand_slovenia_YUG 
 				} 
-<<<<<<< Updated upstream
+ 
 			}
 
 			if = {
@@ -13774,12 +13929,11 @@ focus_tree = {
 								}
 							}
 						}
+					} 
+					country_event = { id = germany.5 days = 1}
+					hidden_effect = {
+						country_event = { id = germany.1050 days = 2} 
 					}
-=======
-				country_event = { id = germany.5 days = 1}
-				hidden_effect = {
-					country_event = { id = germany.1050 days = 2}
->>>>>>> Stashed changes
 				}
 			}
 		}
@@ -14660,7 +14814,7 @@ focus_tree = {
 					create_equipment_variant = {
 						name = "Panzer VII Löwe"
 						type = heavy_tank_chassis_2
-						design_team = mio:GER_daimler_benz_organization #We feed on your tears
+						design_team = mio:GER_porsche_organization
 						parent_version = 0
 						modules = {
 							main_armament_slot = tank_heavy_cannon_2
@@ -19969,110 +20123,7 @@ focus_tree = {
 			}
 		}
 	}
-	
-	focus = {
-		id = GER_heed_von_neuraths_concerns #Von Neurath
-		icon = GFX_focus_GER_heed_von_neuraths_concerns
-		prerequisite = { focus = GER_remilitarize_the_rhineland }
-		mutually_exclusive = { focus = GER_reorganize_the_wehrmacht }
-		x = -10
-		y = 1
-		relative_position_id = GER_remilitarize_the_rhineland
-		cost = 5
-		available = {
-		}
-		allow_branch = {
-			always = no
-		}
 
-		search_filters = { FOCUS_FILTER_POLITICAL_CHARACTER FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY }
-
-		completion_reward = {
-			add_political_power = 50
-			add_stability = 0.05
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = konstantin_von_neurath
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			custom_effect_tooltip = {
-				localization_key = remove_character_as_tt
-				CHARACTER = GER_joachim_von_ribbentrop
-				ROLE = political_advisor
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			if = {
-				limit = {
-					has_country_leader_with_trait = GER_der_fuhrer
-				}
-				random_character = {
-					limit = {
-						is_country_leader = yes
-					}
-					swap_country_leader_traits = {
-						remove = GER_der_fuhrer
-						add = GER_der_fuhrer_neurath
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					has_country_leader_with_trait = GER_der_fuhrer_fuhrerprinzip
-				}
-				random_character = {
-					limit = {
-						is_country_leader = yes
-					}
-					swap_country_leader_traits = {
-						remove = GER_der_fuhrer_fuhrerprinzip
-						add = GER_der_fuhrer_fuhrerprinzip_neurath
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					has_completed_focus = GER_fuhrerprinzip
-				}
-				add_country_leader_trait = GER_der_fuhrer_fuhrerprinzip_neurath
-			}
-			else = {
-				add_country_leader_trait = GER_der_fuhrer_neurath
-			}
-		}
-	}
-
-	focus = {
-		id = GER_war_preparations
-		icon = GFX_goal_generic_axis_build_infantry
-		#icon = GFX_goal_generic_military_sphere
-		#icon = GFX_goal_generic_small_arms
-		
-		prerequisite = { focus = GER_heed_von_neuraths_concerns }
-		x = 0
-		y = 1
-		relative_position_id = GER_heed_von_neuraths_concerns
-		cost = 5
-		available = {
-			has_war = no
-		}
-
-		search_filters = {}
-
-		completion_reward = {
-			custom_effect_tooltip = GER_war_preparations_tt
-			effect_tooltip = {
-				add_timed_idea = {
-					idea = GER_strengthened_supply_lines_ns
-					days = 730
-				}
-			}
-		}
-	}
 	
 	focus = {
 		id = GER_prepare_for_the_next_blockade_ww
@@ -20110,425 +20161,6 @@ focus_tree = {
 			add_equipment_to_stockpile = {
 				type = train_equipment
 				amount = 25
-			}
-		}
-	}
-
-	focus = {
-		id = GER_reorganize_secret_services
-		icon = GFX_focus_generic_secret_service_agency
-		prerequisite = { focus = GER_war_preparations }
-		x = -1
-		y = 1
-		relative_position_id = GER_war_preparations
-		cost = 10
-
-		allow_branch = {
-			always = no
-			has_dlc = "La Resistance"
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-					OR = {
-						has_completed_focus = GER_oppose_hitler
-						has_completed_focus = GER_oppose_hitler_ww
-					}
-				}
-			}
-		}
-
-		available = {
-		}
-
-		search_filters = {}
-
-		completion_reward = {
-			custom_effect_tooltip = generic_remove_as_political_advisor_tt
-			show_ideas_tooltip = GER_wilhelm_canaris
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			GER_add_or_modify_military_intelligence_service = yes
-			add_to_variable = { 
-				GER_military_intelligence_service_operative_slot = 1
-				tooltip = operative_slot_tt
-			}
-			add_to_variable = { 
-				GER_military_intelligence_service_agency_upgrade_time = -0.2
-				tooltip = agency_upgrade_time_tt
-			}
-
-			if = {
-				limit = {
-					has_dlc = "La Resistance"
-				}
-				GER_create_operative_hans_haupt = yes
-			}
-		}
-	}
-
-	focus = {
-		id = GER_subversive_infiltrators
-		icon = GFX_focus_ARG_keep_it_in_the_party
-		prerequisite = { focus = GER_reorganize_secret_services }
-
-		x = 0
-		y = 2
-		relative_position_id = GER_reorganize_secret_services
-		cost = 5
-		available = {
-		}
-
-		search_filters = {}
-
-		completion_reward = {
-			custom_effect_tooltip = GER_modify_military_intelligence_service_modifier_tt
-			add_to_variable = { 
-				GER_military_intelligence_service_operative_slot = 1
-				tooltip = operative_slot_tt
-			}
-			add_to_variable = { 
-				GER_military_intelligence_service_boost_ideology_mission_factor = 0.25
-				tooltip = boost_ideology_mission_factor_tt
-			}
-			add_to_variable = { 
-				GER_military_intelligence_service_master_ideology_drift = 0.15
-				tooltip = master_ideology_drift_tt
-			}
-
-			if = {
-				limit = {
-					has_dlc = "La Resistance"
-				}
-				GER_create_operative_otto_von_bolschwing = yes
-
-				if = {
-					limit = {
-						controls_state = 16 #PARIS
-					}
-					GER_create_operative_coco_chanel = yes
-				}
-				else = {
-					set_country_flag = GER_coco_chanel_ready_to_join_as_operative_flag
-				}
-			}
-		}
-	}
-
-	focus = {
-		id = GER_befriend_czechoslovakia
-		icon = GFX_focus_generic_befriend_czechoslovakia
-		prerequisite = { focus = GER_war_preparations }
-		mutually_exclusive = { focus = GER_demand_sudetenland }
-		x = 1
-		y = 1
-		relative_position_id = GER_war_preparations
-		cost = 5
-		
-		bypass = {
-			CZE = { is_ally_with = GER }
-		}
-
-		available = { 
-			has_army_manpower = { size > 749999 }
-			NOT = { has_war_with = CZE }
-			CZE = {
-				custom_trigger_tooltip = {
-					tooltip = GER_alone_or_peace_faction_tt
-					is_alone_or_in_faction_at_peace_with_GER = yes
-				}
-				exists = yes
-			}
-		}
-		
-		cancel = {
-			OR = {
-				NOT = { country_exists = CZE }
-				has_war_with = CZE
-			}
-		}
-
-		cancel_if_invalid = yes
-		available_if_capitulated = no
-
-		ai_will_do = {
-			factor = 2.5
-			modifier = {
-				factor = 0
-				CZE = {
-					has_opinion = {
-						target = GER
-						value < 0
-					}
-				}
-			}
-			modifier = {
-				factor = 5
-				CZE = {
-					has_opinion = {
-						target = GER
-						value > 20
-					}
-				}
-			}
-			modifier = {
-				factor = 4
-				CZE = {
-					has_completed_focus = CZE_german_leanings
-				}
-			}
-			modifier = {
-				factor = 4
-				CZE = {
-					OR = {
-						has_completed_focus = CZE_deliver_sudetenland
-						has_completed_focus = CZE_feeding_the_alligator
-					}
-				}
-			}
-			modifier = {
-				factor = 2
-				CZE = {
-					has_completed_focus = CZE_go_right
-				}
-			}
-			modifier = {
-				factor = 0
-				OR = {
-					has_government = democratic
-					has_government = communism
-				}
-			}
-		}		
-
-		search_filters = { FOCUS_FILTER_POLITICAL }
-
-		completion_reward = {
-			if = {
-				limit = {
-					CZE = {
-						NOT = {
-							has_completed_focus = CZE_unify_the_fascist_parties
-						}
-					}
-				}
-				CZE = {
-					country_event = { id = wuw_GER_diplomacy.10 hours = 6 }
-				}
-	
-				custom_effect_tooltip = if_they_accept_tt
-	
-				CZE = {
-					effect_tooltip = {
-						IF = {
-							limit = {
-								PREV = {
-									has_government = fascism
-								}
-							}
-							add_timed_idea = {
-								idea = GER_fascism_influence
-								days = 730
-							}
-						}		
-						ELSE_IF = {
-							limit = {
-								PREV = {
-									has_government = democratic
-								}
-							}
-							add_timed_idea = {
-								idea = GER_democratic_influence
-								days = 730
-							}
-						}
-						ELSE_IF = {
-							limit = {
-								PREV = {
-									has_government = neutrality
-								}
-							}
-							add_timed_idea = {
-								idea = GER_neutrality_influence
-								days = 730
-							}
-						}
-						add_opinion_modifier = { target = GER modifier = ger_cze_diplomatic_focus }
-					}
-				}
-				hidden_effect = {
-					CZE = {
-						set_country_flag = GER_influencing_CZE_flag
-					}
-					news_event = { hours = 6 id = news.200 }
-				}
-			}
-			else = {
-				CZE = {
-					country_event = generic.5
-				}
-			}
-		}
-	}
-
-	focus = {
-		id = GER_integrate_czechoslovakia
-		icon = GFX_focus_GER_integrate_czechoslovakia
-		prerequisite = { focus = GER_befriend_czechoslovakia }
-
-		x = 0
-		y = 2
-		relative_position_id = GER_befriend_czechoslovakia
-		cost = 10
-
-		ai_will_do = {
-			factor = 10
-			modifier = {
-				factor = 0
-				OR = {
-					has_government = democratic
-					has_government = communism
-				}
-			}
-		}
-
-		available = {
-			is_subject = no
-			CZE = {
-				OR = {
-					has_government = fascism
-					fascism > 0.5
-				}
-				OR = {
-					is_in_faction = no
-					is_in_faction_with = ROOT
-				}
-				OR = {
-					is_subject = no
-					is_subject_of = ROOT
-				}
-			}
-		}
-
-		bypass = {
-			OR = {
-				has_war_with = CZE
-				NOT = { country_exists = CZE }
-				CZE = {
-					is_subject = yes
-					NOT = { is_subject_of = ROOT }
-					OVERLORD = {
-						is_in_faction_with = ROOT
-					}	
-				}
-				CZE = { 
-					is_subject_of = ROOT
-					OR = {
-						has_completed_focus = CZE_german_minor_ally
-						has_completed_focus = CZE_german_puppet
-						has_completed_focus = CZE_complete_capitulation
-					}
-				}
-				CZE = {
-					has_completed_focus = CZE_work_with_germany
-					is_in_faction_with = ROOT
-				}
-			}
-		}
-
-		will_lead_to_war_with = CZE
-
-		search_filters = { FOCUS_FILTER_ANNEXATION }
-
-		completion_reward = {
-			add_named_threat = { threat = 5 name = GER_integrate_czechoslovakia }
-			### CLAIMS
-			if = {
-				limit = {
-					69 = {
-						controller = {
-							NOT = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				add_state_claim = 69
-			}
-			if = {
-				limit = {
-					972 = {
-						controller = {
-							NOT = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				add_state_claim = 972
-			}
-			if = {
-				limit = {
-					74 = {
-						controller = {
-							NOT = {
-								tag = ROOT
-								is_subject_of = ROOT
-							}
-						}
-					}
-				}
-				add_state_claim = 74
-			}
-			if = {
-				limit = {
-					CZE = {
-						OR = {
-							is_subject = no
-							is_subject_of = ROOT
-						}
-					}
-				}
-				CZE = { country_event = { id = wuw_GER_diplomacy.117 days = 1 }}
-				custom_effect_tooltip = if_they_accept_tt
-				effect_tooltip = {
-					annex_country = {
-						target = CZE
-						transfer_troops = yes
-					}
-
-					custom_effect_tooltip =  generic_skip_one_line_tt
-					every_state = {
-						limit = {
-							is_owned_and_controlled_by = CZE
-							OR = {
-								state = 69
-								state = 972
-								state = 74
-							}
-						}
-						add_core_of = PREV
-					}
-				}
-			}
-			if = {
-				limit = {
-					CZE = {
-						is_subject = yes
-						NOT = { is_subject_of = ROOT }
-					}
-				}
-				create_wargoal = {
-					type = annex_everything
-					target = CZE
-				}
 			}
 		}
 	}
@@ -20846,7 +20478,6 @@ focus_tree = {
 		id = GER_utilize_the_nordliche_gesellschaft
 		icon = GFX_focus_generic_scandinavia_flags
 		prerequisite = { focus = GER_influence_the_baltics }
-		mutually_exclusive = { focus = GER_operation_weserubung }
 		x = 0
 		y = 3
 		relative_position_id = GER_influence_the_baltics
@@ -20872,101 +20503,13 @@ focus_tree = {
 			custom_effect_tooltip = GER_unlock_influence_countries_tt
 		}
 	}
-
-	focus = {
-		id = GER_operation_tannenbaum
-		icon = GFX_focus_attack_switzerland
-		prerequisite = { focus = GER_war_with_france }
-		mutually_exclusive = { focus = GER_the_swiss_gold }
-		x = 1
-		y = 1
-		relative_position_id = GER_war_with_france
-		cost = 10
-
-		will_lead_to_war_with = SWI
-		
-		cancel_if_invalid = yes
-
-		available = {
-			is_subject = no
-			NOT = { has_guaranteed = SWI }
-			NOT = { has_non_aggression_pact_with = SWI }
-			SWI = {
-				exists = yes
-				NOT = { is_ally_with = ROOT }
-			}
-		}
-		allow_branch = {
-			always = no
-		}
-
-		ai_will_do = {
-			factor = 10
-			modifier = {
-				factor = 0
-				is_historical_focus_on = yes
-			}
-			modifier = {
-				factor = 0
-				OR = {
-					has_government = democratic
-					has_government = communism
-				}
-			}
-		}
-
-		search_filters = { FOCUS_FILTER_ANNEXATION }
-		
-		completion_reward = {
-
-			if = {
-				limit = {
-					NOT = { has_war_with = SWI }
-				}
-				create_wargoal = {
-					type = annex_everything
-					target = SWI
-					expire = 0
-				}
-			}
-
-			add_state_claim = 845
-			add_state_claim = 3
-			add_state_claim = 151
-			add_state_claim = 847
-
-			if = {
-				limit = {
-					ITA = {
-						OR = {
-							is_in_faction_with = ROOT
-							is_subject_of = ROOT
-						}
-					}
-				}
-				ITA = {
-					add_state_claim = 846
-				}
-			}
-			else = {
-				add_state_claim = 846
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-
-			add_timed_idea = {
-				idea = GER_operation_tannenbaum_ns
-				days = 180
-			}
-		}
-	}
 	
 	focus = {
 		id = GER_secure_finland
 
 		icon = GFX_focus_FIN_keepers_of_the_north
 
-		prerequisite = { focus = GER_operation_weserubung focus = GER_utilize_the_nordliche_gesellschaft }
+		prerequisite = { focus = GER_operation_weserubung }
 
 		x = 0
 		y = 1
@@ -22301,408 +21844,6 @@ focus_tree = {
 			custom_effect_tooltip = GER_asia_revive_the_schutztruppe_tt
 		}
 	}
-<<<<<<< Updated upstream
-
-	focus = {
-		id = GER_japanese_naval_cooperation
-		icon = GFX_focus_GER_japanese_naval_cooperation
-		prerequisite = { focus = GER_befriend_japan }
-
-		x = 2
-		y = 1
-		relative_position_id = GER_befriend_japan
-		cost = 10
-
-		available = {
-			is_subject = no
-			NOT = { has_war_with = JAP }
-			has_government = fascism
-			JAP = {
-				is_subject = no
-				OR = {
-					is_in_faction = no
-					has_government = fascism
-					NOT = {
-						any_allied_country = {
-							has_war_with = ROOT
-						}
-					}
-				}
-			}
-			any_controlled_state = {
-				OR = {
-					is_on_continent = asia
-					is_on_continent = australia
-				}
-			}
-		}
-
-		search_filters = { FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_tech_bonus = {
-				bonus = 0.75
-				uses = 2
-				category = mio_cat_tech_all_capital_ship_and_modules
-				category = mio_cat_tech_all_carrier_and_modules
-			}
-			navy_experience = 25
-
-			JAP = {
-				country_event = {
-					id = wuw_GER_diplomacy.26
-					hours = 6
-				}
-			}
-
-			custom_effect_tooltip = if_they_accept_tt
-			effect_tooltip = {
-				every_country = {
-					limit = {
-						OR = {
-							AND = {
-								original_tag = GER
-								has_government = fascism
-							}
-							AND = {
-								original_tag = JAP
-								has_government = fascism
-							}
-						}
-					}
-					add_to_tech_sharing_group = GER_JAP_naval_tech_sharing
-				}
-
-				add_named_threat = { 
-					threat = 2
-					name = GER_japanese_naval_cooperation
-				}
-			}
-		}
-	}
-	
-	focus = {
-		id = GER_negotiate_old_colonies_in_the_east
-		icon = GFX_goal_generic_military_deal
-		prerequisite = { focus = GER_befriend_japan }
-
-		x = 0
-		y = 2
-		relative_position_id = GER_befriend_japan
-		cost = 5
-
-		available = {
-			is_subject = no
-			NOT = { has_war_with = JAP }
-			JAP = {
-				exists = yes
-				is_subject = no
-				OR = {
-					is_in_faction = no
-					NOT = {
-						any_allied_country = {
-							has_war_with = ROOT
-						}
-					}
-				}
-			}
-		}
-
-		bypass = {
-			NOT = { country_exists = JAP }
-		}
-
-		ai_will_do = {
-			factor = 10
-			modifier = {
-				factor = 0
-				OR = {
-					has_government = democratic
-					has_government = communism
-				}
-			}
-			modifier = {
-				factor = 0
-				JAP = {
-					has_completed_focus = JAP_sea_tripartite_pact
-					has_government = fascism
-					NOT = {
-						has_war_with = ROOT
-					}
-				}
-			}
-		}
-
-		search_filters = { FOCUS_FILTER_ANNEXATION }
-
-		completion_reward = {
-
-			JAP = {
-				country_event = {
-					id = wuw_GER_diplomacy.23
-					hours = 6
-				}
-			}
-
-			custom_effect_tooltip = if_they_accept_tt
-			custom_effect_tooltip = GER_negotiate_old_colonies_in_the_east_tt
-
-			effect_tooltip = {
-				JAP = {
-					give_guarantee = ROOT
-				}
-				give_guarantee = JAP
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-			custom_effect_tooltip = GER_asia_revive_the_schutztruppe_tt
-
-		}
-	}
-	
-	focus = {
-		id = GER_sentinels_of_the_pacific
-		icon = GFX_focus_GER_sentinels_of_the_pacific
-		prerequisite = { focus = GER_japanese_naval_cooperation }
-		prerequisite = { focus = GER_negotiate_old_colonies_in_the_east }
-
-		x = 0
-		y = 2
-		relative_position_id = GER_japanese_naval_cooperation
-		cost = 5
-		available = {
-			OR = {
-				335 = {
-					is_fully_controlled_by = ROOT
-				}
-				862 = {
-					is_fully_controlled_by = ROOT
-				}
-				743 = {
-					is_fully_controlled_by = ROOT
-				}
-				633 = {
-					is_fully_controlled_by = ROOT
-				}
-				646 = {
-					is_fully_controlled_by = ROOT
-				}
-			}
-		}
-
-		search_filters = { FOCUS_FILTER_NAVY_XP }
-
-		completion_reward = {
-			navy_experience = 35
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-			
-			IF = { #singapore
-				limit = { 862 = { is_fully_controlled_by = ROOT} }
-				862 = {
-					add_dynamic_modifier = {
-						modifier = GER_sentinels_of_the_pacific_modifier
-						days = 180
-					}
-				}
-				custom_effect_tooltip = generic_skip_one_line_tt
-			}
-
-
-			IF = { #java
-				limit = { 335 = { is_fully_controlled_by = ROOT} }
-				335 = {
-					add_dynamic_modifier = {
-						modifier = GER_sentinels_of_the_pacific_modifier
-						days = 180
-					}
-				}
-				custom_effect_tooltip = generic_skip_one_line_tt
-			}
-
-
-			IF = { #qingdao
-				limit = { 743 = { is_fully_controlled_by = ROOT} }
-				743 = {
-					add_dynamic_modifier = {
-						modifier = GER_sentinels_of_the_pacific_modifier
-						days = 180
-					}
-				}
-				custom_effect_tooltip = generic_skip_one_line_tt
-			}
-
-
-			IF = { #marshall islands
-				limit = { 633 = { is_fully_controlled_by = ROOT} }
-				633 = {
-					add_dynamic_modifier = {
-						modifier = GER_sentinels_of_the_pacific_modifier
-						days = 180
-					}
-				}
-				custom_effect_tooltip = generic_skip_one_line_tt
-			}
-
-
-			IF = { #saipan
-				limit = { 646 = { is_fully_controlled_by = ROOT} }
-				646 = {
-					add_dynamic_modifier = {
-						modifier = GER_sentinels_of_the_pacific_modifier
-						days = 180
-					}
-				}
-			}
-
-			IF = { #if none of the states are controlled by Germany, show tooltip
-				limit = {
-					862 = {
-						NOT = {
-							is_fully_controlled_by = ROOT
-						}
-					}
-					335 = {
-						NOT = {
-							is_fully_controlled_by = ROOT
-						}
-					}
-					743 = {
-						NOT = {
-							is_fully_controlled_by = ROOT
-						}
-					}
-					633 = {
-						NOT = {
-							is_fully_controlled_by = ROOT
-						}
-					}
-					646 = {
-						NOT = {
-							is_fully_controlled_by = ROOT
-						}
-					}
-				}
-
-				custom_effect_tooltip = GER_sentinels_of_the_pacific_tt
-				effect_tooltip = {
-					add_dynamic_modifier = {
-						modifier = GER_sentinels_of_the_pacific_modifier
-						days = 180
-					}
-				}
-
-				hidden_effect = {
-					delete_unit_template_and_units = {
-						division_template = "Asiatische Schutztruppe"
-						disband = yes #if yes, will refund equipment/manpower.
-					}
-
-					division_template = {
-						name = "Asiatische Schutztruppe"	
-						division_names_group = GER_MIL_02
-						template_counter = 99
-						is_locked = yes
-						regiments = {
-							militia = { x = 0 y = 0 }
-							militia = { x = 0 y = 1 }
-							militia = { x = 0 y = 2 }
-							militia = { x = 1 y = 0 }
-							militia = { x = 1 y = 1 }
-						}
-						support = {
-						}
-						override_model = GER_infantry_alt_3_entity
-					}
-				}
-			}
-		}
-	}
-	
-	focus = {
-		id = GER_create_asian_reichskommissariat
-		icon = GFX_focus_GER_create_asian_reichskommissariat
-		prerequisite = { focus = GER_ally_chiang_kai_shek focus = GER_negotiate_old_colonies_in_the_east }
-
-		x = 2
-		y = 1
-		relative_position_id = GER_ally_chiang_kai_shek
-		cost = 10
-		available = {
-			is_subject = no
-			has_government = fascism
-			has_completed_focus = GER_uplift_the_rosenberg_office
-			any_controlled_state = {
-				is_on_continent = asia
-			}
-		}
-
-		search_filters = { FOCUS_FILTER_MILITARY_CHARACTER }
-
-		completion_reward = {
-
-			IF = {
-				limit = {
-					NOT = {
-						has_global_flag = falkenhausen_recalled
-					}
-				}
-				custom_effect_tooltip = GER_japan_friend_tt
-				set_global_flag = falkenhausen_recalled
-				if = {
-					limit = {
-						has_dlc = "Waking the Tiger"
-					}
-					show_unit_leaders_tooltip = GER_alexander_von_falkenhausen
-				}
-			}
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-			unlock_decision_tooltip = GER_reichskommissariat_arabien
-			unlock_decision_tooltip = GER_reichskommissariat_hindustan
-			unlock_decision_tooltip = GER_reichskommissariat_ostasien
-			unlock_decision_tooltip = GER_reichskommissariat_australasien
-		}
-	}
-	
-	focus = {
-		id = GER_south_east_asian_natural_wealth
-		icon = GFX_focus_GER_south_east_asian_natural_wealth
-		prerequisite = { focus = GER_ally_chiang_kai_shek focus = GER_negotiate_old_colonies_in_the_east }
-
-		x = 2
-		y = 0
-		relative_position_id = GER_create_asian_reichskommissariat
-		cost = 10
-		available = {
-			is_subject = no
-		}
-
-		search_filters = { FOCUS_FILTER_ANNEXATION }
-
-		completion_reward = {
-			add_named_threat = { 
-				threat = 5
-				name = GER_south_east_asian_natural_wealth
-			}
-
-			add_state_claim = 333 #North Borneo
-			add_state_claim = 334 #Kalimantan
-			add_state_claim = 335 #Java
-			add_state_claim = 862 #Singapore
-			add_state_claim = 667 #Lesser Sunda Islands
-			add_state_claim = 668 #Moluccas
-			add_state_claim = 672 # Sumatra
-			add_state_claim = 673 #Sulawesi
-			add_state_claim = 721 #Portugese Timor 
-			add_state_claim = 738 #Aru Islands
-
-			custom_effect_tooltip = generic_skip_one_line_tt
-			custom_effect_tooltip = GER_south_east_asian_natural_wealth_tt
-		}
-	}
-=======
->>>>>>> Stashed changes
 	
 	focus = {
 		id = GER_the_proud_eagle_and_the_resurgent_dragon 
@@ -22809,39 +21950,9 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = -43
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_oppose_hitler_ww
-			}
-		}
-		offset = {
-			x = -5
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_monarchist_sentiment
-			}
-		}
-		offset = {
-			x = -10
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_start_the_proletarian_revolution
-			}
-		}
+ 
+ 
+ 
 
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_POLITICAL_CHARACTER FOCUS_FILTER_MILITARY_CHARACTER }
 
@@ -23143,17 +22254,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = 11
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_start_the_proletarian_revolution
-			}
-		}
+ 
 
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL_CHARACTER }
 
@@ -26934,17 +26035,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = -11
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_monarchist_sentiment
-			}
-		}
+ 
 
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_POLITICAL_CHARACTER }
 
@@ -27076,17 +26167,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = 12
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_start_the_proletarian_revolution
-			}
-		}
+ 
 
 		#offset = {
 		#	x = -7
@@ -36837,40 +35918,10 @@ focus_tree = {
 
 		relative_position_id = GER_remilitarize_the_rhineland
 
-		offset = {
-			x = -42
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_oppose_hitler
-			}
-		}
-		offset = {
-			x = -8
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_reestablish_free_elections
-			}
-		}
+ 
+ 
 
-		offset = {
-			x = -1
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_revive_the_kaiserreich
-			}
-		}
+ 
 
 		mutually_exclusive = { focus = GER_remilitarize_the_rhineland }
 
@@ -36991,17 +36042,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_revive_the_kaiserreich
-			}
-		}
+ 
 
 		available = {
 			is_subject = no
@@ -38746,17 +37787,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = -1
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = GER_reestablish_free_elections
-			}
-		}
+ 
 	
 		available = {
 			is_subject = no

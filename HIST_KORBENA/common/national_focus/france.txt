@@ -1705,8 +1705,7 @@ focus_tree = {
 			}
 		}
 	}
-<<<<<<< Updated upstream
-=======
+  
 
 	focus = {
 		id = FRA_invite_communist_ministers
@@ -2951,8 +2950,7 @@ focus_tree = {
 			add_ideas = { FRA_egalite_liberte_solidarite }
 		}
 	}
-
->>>>>>> Stashed changes
+ 
 	focus = {
 		id = FRA_reform_the_labour_laws
 		icon = GFX_goal_generic_production
@@ -3667,33 +3665,11 @@ focus_tree = {
 		x = 7
 		y = 2
 
-<<<<<<< Updated upstream
+ 
 		
-		offset = {
-			x = -4
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_form_the_popular_front
-			}
-		}
-		offset = {
-			x = -5
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_revive_the_national_bloc
-			}
-		}
-
-=======
->>>>>>> Stashed changes
+ 
+ 
+  
 		prerequisite = {
 			focus = FRA_form_the_popular_front
 			focus = FRA_revive_the_national_bloc
@@ -4037,8 +4013,7 @@ focus_tree = {
 		x = 0
 		y = 1
 
-<<<<<<< Updated upstream
-=======
+  
 		allow_branch = {
 			always = no
 			has_dlc = "Death or Dishonor"
@@ -4055,8 +4030,7 @@ focus_tree = {
 				}
 			}
 		}
-
->>>>>>> Stashed changes
+ 
 		prerequisite = {
 			focus = FRA_invest_in_our_weaker_allies
 		}
@@ -4664,27 +4638,169 @@ focus_tree = {
 			}
 		}
 	}
+	focus = {
+		id = FRA_leftist_rhetoric
+		icon = GFX_goal_generic_propaganda
+	 	available = {
+		}
+	 	prerequisite = { focus = FRA_form_the_popular_front }
+		x = -3
+		y = 1
+		relative_position_id = FRA_form_the_popular_front
+		cost = 10
+		allow_branch = {
+			NOT = { has_dlc = "La Resistance" }
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = FRA_revive_the_national_bloc
+				}
+			}
+		}
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			add_ideas = maurice_thorez
+			every_other_country = {
+				limit = { 
+					has_government = communism
+					num_of_factories > 30
+				}
+				add_opinion_modifier = { 
+					target = ROOT 
+					modifier =  FRA_leftist_rhetoric_communism
+				}
+			}
+			every_other_country = {
+				limit = { 
+					has_government = democratic
+					num_of_factories > 30
+				}
+				add_opinion_modifier = { 
+					target = ROOT
+					modifier = FRA_leftist_rhetoric_democratic
+				}
+			}
+			every_other_country = {
+				limit = { 
+					has_government = fascism
+					num_of_factories > 30
+				}
+				add_opinion_modifier = { 
+					target = ROOT 
+					modifier = FRA_leftist_rhetoric_fascism
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = FRA_national_mobilization
+		icon = GFX_goal_generic_allies_build_infantry
+	 	available = {
+	 		OR = {
+	 			has_government = communism
+	 			communism > 0.4
+	 		}
+		}
+	 	prerequisite = { focus = FRA_leftist_rhetoric }
+		x = 0
+		y = 1
+		relative_position_id = FRA_leftist_rhetoric
+		cost = 10
+
+		available_if_capitulated = yes
+
+
+		ai_will_do = {
+			factor = 1
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			remove_ideas = FRA_disjointed_government
+			add_ideas = FRA_national_mobilization_focus
+		}
+	}
+
+	focus = {
+		id = FRA_join_comintern
+		icon = GFX_goal_support_communism
+		mutually_exclusive = { focus = FRA_humanite_unie }
+	 	available = {
+	 		is_puppet = no
+	 		is_in_faction = no
+	 		OR = {
+	 			has_government = communism
+	 			communism > 0.4
+	 		}
+	 		has_war = no
+ 			SOV = {
+ 				exists = yes
+ 				has_government = communism
+ 				is_faction_leader = yes
+ 			}
+		}
+	 	prerequisite = { focus = FRA_national_mobilization }
+	 	bypass = {
+	 		is_in_faction_with = SOV
+	 	}
+		x = 1
+		y = 1
+		relative_position_id = FRA_national_mobilization
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			SOV = { country_event = { id = soviet.29 days = 1 } }
+		}
+	}	
+
+	focus = {
+		id = FRA_humanite_unie
+		icon = GFX_goal_generic_dangerous_deal
+		mutually_exclusive = { focus = FRA_join_comintern }
+	 	available = {
+	 		is_puppet = no
+		}
+	 	prerequisite = { focus = FRA_national_mobilization }
+		x = -1
+		y = 1
+		relative_position_id = FRA_national_mobilization
+		cost = 10
+
+		available_if_capitulated = yes
+
+		ai_will_do = {
+			factor = 1
+		}
+		search_filters = { FOCUS_FILTER_POLITICAL }
+		completion_reward = {
+			set_rule = { can_create_factions = yes }
+		}
+	}	
 
 	focus = {
 		id = FRA_revive_the_national_bloc
 		icon = GFX_focus_generic_strike_at_democracy2
 		x = 35
 		y = 0
-<<<<<<< Updated upstream
+ 
 		
-		offset = {
-			x = -9
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_revive_the_national_bloc
-			}
-		}
-=======
->>>>>>> Stashed changes
+   
 
 		allow_branch = {
 			if = {
@@ -5042,8 +5158,7 @@ focus_tree = {
 			remove_ideas = FRA_political_violence
 		}
 	}	
-<<<<<<< Updated upstream
-=======
+  
 
 	focus = {
 		id = FRA_utilize_the_leagues
@@ -8350,128 +8465,29 @@ focus_tree = {
 		}
 	}
 
-
->>>>>>> Stashed changes
+ 
 	##### END ###########
 
 	focus = {
 		id = FRA_naval_rearmament
 		icon = GFX_goal_generic_construct_naval_dockyard
-<<<<<<< Updated upstream
+ 
 		x = 49
 		y = 0
 
-		offset = {
-			x = -16
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "La Resistance" }
-			}
-		}
-		offset = {
-			x = -12
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "La Resistance"}
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_form_the_popular_front
-			}
-		}
-		offset = {
-			x = -9
-			y = 0
-			trigger = {
-				NOT = { has_dlc = "La Resistance"}
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_revive_the_national_bloc
-			}
-		}
-		offset = {
-			x = -27
-			y = 0
-			trigger = {
-				has_dlc = "La Resistance"
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_form_the_popular_front
-			}
-		}
-		offset = {
-			x = -10
-			y = 0
-			trigger = {
-				has_dlc = "La Resistance"
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_revive_the_national_bloc
-			}
-		}
-		offset = {
-			x = -3
-			y = 0
-			trigger = {
-				has_dlc = "La Resistance"
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_form_the_popular_front
-				has_completed_focus = FRA_review_foreign_policy
-			}
-		}
-		offset = {
-			x = -20
-			y = 0
-			trigger = {
-				has_dlc = "La Resistance"
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_revive_the_national_bloc
-				has_completed_focus = FRA_review_foreign_policy
-			}
-		}
-		offset = {
-			x = -11
-			y = 0
-			trigger = {
-				has_dlc = "La Resistance"
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_national_regeneration
-			}
-		}
-		offset = {
-			x = -17
-			y = 0
-			trigger = {
-				has_dlc = "La Resistance"
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = FRA_the_council_of_rambouillet
-			}
-		}
-
-=======
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
 		x = 42
 		y = 0
-
->>>>>>> Stashed changes
+ 
 		cost = 10
 		available_if_capitulated = yes
 		search_filters = { FOCUS_FILTER_INDUSTRY }

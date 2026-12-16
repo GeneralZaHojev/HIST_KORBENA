@@ -10,14 +10,11 @@ tags={
 	"National Focuses"
 }
 name="HIST_KORBENA"
+replace_path="history/states"
 replace_path="map/strategicregions"
 replace_path="map/supplyareas"
-<<<<<<< Updated upstream
-name="HIST_KORBENA"
-supported_version="1.18.0.0"
-=======
 replace_path="history/states"
 replace_path="history/units"
 supported_version="1.19.4.2"
+path="C:/Users/andij/Documents/GitHub/HIST_KORBENA/HIST_KORBENA"
 remote_file_id="3789880129"
->>>>>>> Stashed changes

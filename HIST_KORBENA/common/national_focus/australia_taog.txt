@@ -2455,17 +2455,7 @@ focus_tree = {
 	
 		cost = 5
 
-		offset = {
-			x = -49
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_against_war_and_fascism
-			}
-		}
+ 
 
 		available = {
 		}
@@ -3549,13 +3539,7 @@ focus_tree = {
 	
 		cost = 5
 
-		offset = {
-			x = -2
-			y = 0 
-			trigger = {
-				has_idea = AST_monarchist_intervention_spirit
-			}
-		}
+ 
 
 		available = {
 		}
@@ -4682,16 +4666,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = -1
-			y = 0
-			trigger = {
-				NOT = {
-					has_idea = AST_monarchist_intervention_spirit
-					has_completed_focus = AST_for_crown_and_empire
-				}
-			}
-		}
+ 
 
 		available = {
 			has_government = fascism
@@ -4754,16 +4729,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = -1
-			y = 0
-			trigger = {
-				NOT = {
-					has_idea = AST_monarchist_intervention_spirit
-					has_completed_focus = AST_for_crown_and_empire
-				}
-			}
-		}
+ 
 
 		available = {
 			has_government = fascism
@@ -4933,18 +4899,7 @@ focus_tree = {
 
 		cost = 5
 
-		offset = {
-			x = 0
-			y = 1
-			trigger = {
-				OR = {
-					has_idea = AST_new_guard_spirit
-					has_completed_focus = AST_the_kings_men
-					has_completed_focus = AST_campbells_men
-					has_completed_focus = AST_the_commander_returns
-				}
-			}
-		}
+ 
 
 		available = {
 			threat > 0.6
@@ -5041,13 +4996,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				has_idea = AST_monarchist_intervention_spirit
-			}
-		}
+ 
 
 		available = {
 			has_country_flag = AST_a_convenient_disaster_flag
@@ -5099,15 +5048,7 @@ focus_tree = {
 	
 		cost = 10
 
-		offset = {
-			x = 2
-			y = 0
-			trigger = {
-				NOT = { 
-					has_completed_focus = AST_for_crown_and_empire
-				}
-			}
-		}
+ 
 
 		available = {
 		}
@@ -5162,15 +5103,7 @@ focus_tree = {
 	
 		cost = 10
 
-		offset = {
-			x = 2
-			y = 0
-			trigger = {
-				NOT = { 
-					has_completed_focus = AST_for_crown_and_empire
-				}
-			}
-		}
+ 
 
 		available = {
 		}
@@ -5892,13 +5825,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = 1
-			y = 0
-			trigger = {
-				NOT = { has_idea = AST_monarchist_intervention_spirit }
-			}
-		}
+ 
 
 		available = {
 			has_country_flag = AST_a_convenient_disaster_flag
@@ -6006,13 +5933,7 @@ focus_tree = {
 	
 		cost = 10
 
-		offset = {
-			x = -2
-			y = 0
-			trigger = {
-				has_idea = AST_monarchist_intervention_spirit
-			}
-		}
+ 
 
 		available = {
 		}
@@ -6044,13 +5965,7 @@ focus_tree = {
 	
 		cost = 10
 
-		offset = {
-			x = -2
-			y = 0
-			trigger = {
-				has_idea = AST_monarchist_intervention_spirit
-			}
-		}
+ 
 
 		available = {
 			custom_trigger_tooltip = {
@@ -7037,17 +6952,7 @@ focus_tree = {
 			}
 		}
 
-		offset = {
-			x = -49
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_against_war_and_fascism
-			}
-		}
+ 
 
 		available = {
 		}
@@ -10204,41 +10109,11 @@ focus = {
 	
 		cost = 10
 
-		offset = {
-			x = -49
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_australia_first
-			}
-		}
+ 
 
-		offset = {
-			x = -75
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_war_is_coming
-			}
-		}
+ 
 
-		offset = {
-			x = -82
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_against_war_and_fascism
-			}
-		}
+ 
 
 		available = {
 		}
@@ -10617,41 +10492,11 @@ focus = {
 	
 		cost = 5
 
-		offset = {
-			x = -49
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_australia_first
-			}
-		}
+ 
 
-		offset = {
-			x = -25
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_war_is_coming
-			}
-		}
+ 
 
-		offset = {
-			x = -58
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_against_war_and_fascism
-			}
-		}
+ 
 
 		available = {
 		}
@@ -11702,41 +11547,11 @@ focus = {
 	
 		cost = 5
 
-		offset = {
-			x = -49
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_australia_first
-			}
-		}
+ 
 
-		offset = {
-			x = -25
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_war_is_coming
-			}
-		}
+ 
 
-		offset = {
-			x = -58
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_against_war_and_fascism
-			}
-		}
+ 
 
 		available = {
 		}
@@ -12376,41 +12191,11 @@ focus = {
 
 		cost = 5
 
-		offset = {
-			x = -49
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_australia_first
-			}
-		}
+ 
 
-		offset = {
-			x = -25
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_war_is_coming
-			}
-		}
+ 
 
-		offset = {
-			x = -58
-			y = 0
-			trigger = {
-				has_game_rule = {
-					rule = obsolete_focus_branches_visibility
-					option = HIDE
-				}
-				has_completed_focus = AST_against_war_and_fascism
-			}
-		}
+ 
 
 		available = {
 		}

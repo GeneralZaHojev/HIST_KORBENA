@@ -1,4 +1,4 @@
-﻿### search_filters = {FOCUS_FILTER_POLITICAL}
+### search_filters = {FOCUS_FILTER_POLITICAL}
 ### search_filters = {FOCUS_FILTER_RESEARCH}
 ### search_filters = {FOCUS_FILTER_INDUSTRY}
 ### search_filters = {FOCUS_FILTER_STABILITY}
@@ -196,10 +196,10 @@ focus_tree = {
 				limit = { 
 					has_state_flag = SOV_finish_five_year_plan_2IC 
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = industrial_complex
-					level = 1
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -228,10 +228,10 @@ focus_tree = {
 							include_locked = yes
 						}
 					}
-					add_extra_state_shared_building_slots = 1
+					add_extra_state_shared_building_slots = 2
 					add_building_construction = {
 						type = industrial_complex
-						level = 1
+						level = 2
 						instant_build = yes
 					}
 					set_state_flag = SOV_finish_five_year_plan_2IC
@@ -247,10 +247,10 @@ focus_tree = {
 							include_locked = yes
 						}
 					}
-					add_extra_state_shared_building_slots = 1
+					add_extra_state_shared_building_slots = 2
 					add_building_construction = {
 						type = industrial_complex
-						level = 1
+						level = 2
 						instant_build = yes
 					}
 					set_state_flag = SOV_finish_five_year_plan_2IC
@@ -280,10 +280,10 @@ focus_tree = {
 						}
 						NOT = { has_state_flag = SOV_finish_five_year_plan_2IC }
 					}
-					add_extra_state_shared_building_slots = 1
+					add_extra_state_shared_building_slots = 2
 					add_building_construction = {
 						type = industrial_complex
-						level = 1
+						level = 2
 						instant_build = yes
 					}
 					set_state_flag = SOV_finish_five_year_plan_2IC
@@ -324,7 +324,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_infrastructure_effort_nsb
-		cost = 10
+		cost = 7
 
 		available = {
 			custom_trigger_tooltip = {
@@ -2117,7 +2117,7 @@ focus_tree = {
 		x = 10
 		y = 0
 		relative_position_id = SOV_infrastructure_effort_nsb
-		cost = 5
+		cost = 1
 
 		ai_will_do = {
 			factor = 1
@@ -2381,7 +2381,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_transpolar_flights
-		cost = 10
+		cost = 5
 
 		available = {
 
@@ -2408,7 +2408,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_foster_flying_clubs
-		cost = 10
+		cost = 5
 
 		available = {
 			OR = {
@@ -2441,7 +2441,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_women_in_aviation
-		cost = 10
+		cost = 5
 
 		available = {
 			any_enemy_country = {
@@ -2528,7 +2528,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SOV_foster_flying_clubs
-		cost = 10
+		cost = 5
 
 		mutually_exclusive = { focus = SOV_increase_aircraft_production }
 
@@ -5095,7 +5095,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = SOV_military_engineering_university
-		cost = 10
+		cost = 2
 
 		available = {
 			has_full_control_of_state = 219 #MOSCOW
@@ -5364,7 +5364,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SOV_military_engineering_university
-		cost = 10
+		cost = 1
 
 		mutually_exclusive = { focus = SOV_improve_the_stalin_line }
 
@@ -5605,7 +5605,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_military_engineering_university
-		cost = 10
+		cost = 1
 
 		mutually_exclusive = { focus = SOV_the_molotov_line }
 
@@ -5748,7 +5748,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SOV_move_industry_to_the_urals
-		cost = 5
+		cost = 1
 
 		available = {
 			219 = {
@@ -5882,7 +5882,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SOV_improve_the_stalin_line
-		cost = 10
+		cost = 1
 
 		available = {
 			OR = {
@@ -12420,7 +12420,7 @@ focus_tree = {
 		icon = GFX_focus_generic_strike_at_democracy1
 		prerequisite = { focus = SOV_seek_a_defense_pact_with_the_allies }
 		x = 0
-		y = 2
+		y = 1
 		relative_position_id = SOV_seek_a_defense_pact_with_the_allies
 		cost = 10
 
@@ -12508,6 +12508,35 @@ focus_tree = {
 		}
 	}
 
+	focus = {
+		id = SOV_a_cry_for_help
+		icon = GFX_
+		prerequisite = { focus = SOV_eradicate_western_fascism }
+		x = 0
+		y = 1
+		relative_position_id = SOV_eradicate_western_fascism
+		cost = 10
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 10
+				has_war = yes
+			}	
+		}
+		allow_branch = {
+		}
+
+		available = {
+
+		}
+		
+		search_filters = {FOCUS_FILTER_POLITICAL}
+
+		completion_reward = {
+		
+		}
+	}
 	focus = {
 		id = SOV_policy_of_individual_security
 		icon = GFX_SOV_policy_of_individual_security_ccp_2d_sov_compatibility
@@ -13449,6 +13478,37 @@ focus_tree = {
 			}
 		}
 	}
+
+	
+	focus = {
+		id = SOV_southern_tareade_roude
+		icon = GFX_
+		prerequisite = { focus = SOV_baltic_security }
+		x = 3
+		y = 1
+		relative_position_id = SOV_baltic_security
+		cost = 5
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				has_civil_war = yes
+			}	
+		}
+		allow_branch = {
+		}
+
+		available = {
+
+		}
+		
+		search_filters = {FOCUS_FILTER_POLITICAL}
+
+		completion_reward = {
+
+		}
+	}	
 
 	focus = {
 		id = SOV_respect_baltic_self_determination

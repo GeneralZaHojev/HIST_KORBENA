@@ -1,0 +1,11 @@
+
+ENG_commonwealth_reunification = {
+    icon = generic_political
+    allowed = {
+        tag = ENG
+    }
+    visible = {
+        always = yes
+    }
+    priority = 10
+}

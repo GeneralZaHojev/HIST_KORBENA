@@ -1,0 +1,155 @@
+
+ENG_commonwealth_reunification = {
+
+    # КАНАДА
+    ENG_annex_canada = {
+        icon = generic_operation
+        cost = 0
+        fire_only_once = yes
+
+        visible = {
+            CAN = { exists = yes }
+        }
+
+        complete_effect = {
+            CAN = {
+                every_owned_state = {
+                    set_state_flag = ENG_commonwealth_annexed
+                }
+            }
+
+            annex_country = { target = CAN }
+
+            every_state = {
+                limit = {
+                    has_state_flag = ENG_commonwealth_annexed
+                }
+
+                if = {
+                    limit = {
+                        has_resistance = yes
+                    }
+                    add_compliance = 50
+                }
+
+                clr_state_flag = ENG_commonwealth_annexed
+            }
+        }
+
+        ai_will_do = { factor = 0 }
+    }
+
+    # ЮЖНАЯ АФРИКА
+    ENG_annex_south_africa = {
+        icon = generic_operation
+        cost = 0
+        fire_only_once = yes
+
+        visible = {
+            SAF = { exists = yes }
+        }
+
+        complete_effect = {
+            SAF = {
+                every_owned_state = {
+                    set_state_flag = ENG_commonwealth_annexed
+                }
+            }
+
+            annex_country = { target = SAF }
+
+            every_state = {
+                limit = {
+                    has_state_flag = ENG_commonwealth_annexed
+                }
+
+                if = {
+                    limit = {
+                        has_resistance = yes
+                    }
+                    add_compliance = 50
+                }
+
+                clr_state_flag = ENG_commonwealth_annexed
+            }
+        }
+
+        ai_will_do = { factor = 0 }
+    }
+
+    # НОВАЯ ЗЕЛАНДИЯ
+    ENG_annex_new_zealand = {
+        icon = generic_operation
+        cost = 0
+        fire_only_once = yes
+
+        visible = {
+            NZL = { exists = yes }
+        }
+
+        complete_effect = {
+            NZL = {
+                every_owned_state = {
+                    set_state_flag = ENG_commonwealth_annexed
+                }
+            }
+
+            annex_country = { target = NZL }
+
+            every_state = {
+                limit = {
+                    has_state_flag = ENG_commonwealth_annexed
+                }
+
+                if = {
+                    limit = {
+                        has_resistance = yes
+                    }
+                    add_compliance = 50
+                }
+
+                clr_state_flag = ENG_commonwealth_annexed
+            }
+        }
+
+        ai_will_do = { factor = 0 }
+    }
+
+    # АВСТРАЛИЯ
+    ENG_annex_australia = {
+        icon = generic_operation
+        cost = 0
+        fire_only_once = yes
+
+        visible = {
+            AST = { exists = yes }
+        }
+
+        complete_effect = {
+            AST = {
+                every_owned_state = {
+                    set_state_flag = ENG_commonwealth_annexed
+                }
+            }
+
+            annex_country = { target = AST }
+
+            every_state = {
+                limit = {
+                    has_state_flag = ENG_commonwealth_annexed
+                }
+
+                if = {
+                    limit = {
+                        has_resistance = yes
+                    }
+                    add_compliance = 50
+                }
+
+                clr_state_flag = ENG_commonwealth_annexed
+            }
+        }
+
+        ai_will_do = { factor = 0 }
+    }
+}

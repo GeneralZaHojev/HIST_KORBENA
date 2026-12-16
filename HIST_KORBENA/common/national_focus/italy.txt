@@ -257,7 +257,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = ITA_ministry_of_italian_africa
-		cost = 5
+		cost = 1
 		available = {
 			OR = {
 				any_controlled_state = {
@@ -572,7 +572,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = ITA_ministry_of_italian_africa
-		cost = 5
+		cost = 1
 		available = {
 			OR = {
 				any_controlled_state = {
@@ -878,7 +878,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = ITA_ministry_of_italian_africa
-		cost = 5
+		cost = 1
 		available = {
 			OR = {
 				550 = {	is_fully_controlled_by = ROOT }
@@ -911,7 +911,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = ITA_ministry_of_italian_africa
-		cost = 5
+		cost = 1
 		available = {
 			OR = {
 				559 = { is_fully_controlled_by = ROOT }
@@ -2729,11 +2729,10 @@ focus_tree = {
 		id = ITA_steel_industry_in_terni
 		icon = GFX_focus_generic_steel
 		prerequisite = { focus = ITA_italian_highways_bba }
-		mutually_exclusive = { focus = ITA_power_plants_in_terni }
 		x = -1
 		y = 1
 		relative_position_id = ITA_italian_highways_bba
-		cost = 10
+		cost = 5
 		available = {
 			has_full_control_of_state = 2
 		}
@@ -2762,11 +2761,10 @@ focus_tree = {
 		id = ITA_power_plants_in_terni
 		icon = GFX_goal_generic_construct_civ_factory
 		prerequisite = { focus = ITA_italian_highways_bba }
-		mutually_exclusive = { focus = ITA_steel_industry_in_terni }
 		x = 1
 		y = 1
 		relative_position_id = ITA_italian_highways_bba
-		cost = 10
+		cost = 5
 		available = {
 			has_full_control_of_state = 2
 		}
@@ -2791,7 +2789,8 @@ focus_tree = {
 	focus = {
 		id = ITA_industria_della_gomma_sintetica
 		icon = GFX_focus_generic_rubber
-		prerequisite = { focus = ITA_steel_industry_in_terni focus = ITA_power_plants_in_terni }
+		prerequisite = { focus = ITA_steel_industry_in_terni }
+		prerequisite = { focus = ITA_power_plants_in_terni }
 
 		x = 1
 		y = 1
@@ -2857,11 +2856,10 @@ focus_tree = {
 		id = ITA_strengthen_northern_industry
 		icon = GFX_focus_ITA_northern_industry
 		prerequisite = { focus = ITA_industria_della_gomma_sintetica }
-		mutually_exclusive = { focus = ITA_modernize_the_mezzogiorno }
 		x = -1
 		y = 1
 		relative_position_id = ITA_industria_della_gomma_sintetica
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -3034,11 +3032,10 @@ focus_tree = {
 		id = ITA_modernize_the_mezzogiorno
 		icon = GFX_focus_ITA_southern_industry
 		prerequisite = { focus = ITA_industria_della_gomma_sintetica }
-		mutually_exclusive = { focus = ITA_strengthen_northern_industry }
 		x = 1
 		y = 1
 		relative_position_id = ITA_industria_della_gomma_sintetica
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -3223,9 +3220,9 @@ focus_tree = {
 	focus = {
 		id = ITA_new_industrialization_program
 		icon = GFX_focus_generic_industry_3
-		prerequisite = { focus = ITA_strengthen_northern_industry focus = ITA_modernize_the_mezzogiorno }
+		prerequisite = { focus = ITA_strengthen_northern_industry }
 		prerequisite = { focus = ITA_expand_national_universities }
-
+		prerequisite = { focus = ITA_modernize_the_mezzogiorno }
 		x = 1
 		y = 2
 		relative_position_id = ITA_strengthen_northern_industry
@@ -3660,7 +3657,6 @@ focus_tree = {
 		icon = GFX_focus_generic_combined_arms
 		prerequisite = { focus = ITA_expand_national_universities }
 		prerequisite = { focus = ITA_redirect_alfa_romeo_production }
-		mutually_exclusive = { focus = ITA_keep_specialization }
 		x = -1
 		y = 2
 		relative_position_id = ITA_redirect_alfa_romeo_production
@@ -3687,7 +3683,6 @@ focus_tree = {
 		icon = GFX_goal_generic_production
 		prerequisite = { focus = ITA_expand_national_universities }
 		prerequisite = { focus = ITA_redirect_alfa_romeo_production }
-		mutually_exclusive = { focus = ITA_increase_production }
 		x = 1
 		y = 2
 		relative_position_id = ITA_redirect_alfa_romeo_production
@@ -3951,6 +3946,9 @@ focus_tree = {
 
 	focus = {
 		id = ITA_vallo_alpino_del_littorio
+		allow_branch = {
+        always = no
+    }
 		icon = GFX_goal_fortify_the_westwall
 		prerequisite = { focus = ITA_milan_comms_industry }
 		prerequisite = { focus = ITA_increase_artillery_production }
@@ -4303,11 +4301,6 @@ focus_tree = {
 		y = 1
 		relative_position_id = ITA_preserve_army_traditions
 		cost = 5
-		available = {
-			any_enemy_country = {
-				is_major_not_original_tag_root = yes
-			}
-		}
 
 		search_filters = {FOCUS_FILTER_ARMY_XP}
 
@@ -5202,11 +5195,6 @@ focus_tree = {
 		y = 1
 		relative_position_id = ITA_citta_dell_aria
 		cost = 5
-		available = {
-			any_enemy_country = {
-				is_major_not_original_tag_root = yes
-			}
-		}
 
 		search_filters = {FOCUS_FILTER_AIR_XP}
 
@@ -5999,6 +5987,9 @@ focus_tree = {
 
 	focus = {
 		id = ITA_improve_overseas_naval_bases
+		allow_branch = {
+		always = no
+		}
 		icon = GFX_focus_generic_coastal_fort
 		prerequisite = { focus = ITA_expand_naval_facilities }
 
@@ -6208,6 +6199,9 @@ focus_tree = {
 
 	focus = {
 		id = ITA_milizia_marittima_di_artiglieria
+		allow_branch = {
+		always = no 
+		}
 		icon = GFX_focus_ITA_milizia_marittima_di_artiglieria
 		prerequisite = { focus = ITA_expand_naval_facilities }
 
@@ -6256,11 +6250,6 @@ focus_tree = {
 		y = 1
 		relative_position_id = ITA_expand_naval_facilities
 		cost = 5
-		available = {
-			any_enemy_country = {
-				is_major_not_original_tag_root = yes
-			}
-		}
 
 		search_filters = {FOCUS_FILTER_NAVY_XP}
 
@@ -8406,7 +8395,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = ITA_solid_progress
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -8619,7 +8608,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = ITA_triumph_in_africa_bba
-		cost = 5
+		cost = 1
 		available = {
 		}
 
@@ -8633,6 +8622,9 @@ focus_tree = {
 
 	focus = {
 		id = ITA_anglo_italian_agreements
+		allow_branch = {
+		always = no
+		}
 		icon = GFX_focus_chi_british_cooperation
 		prerequisite = { focus = ITA_triumph_in_africa_bba }
 
@@ -13649,6 +13641,8 @@ focus_tree = {
 				custom_effect_tooltip = generic_skip_one_line_tt
 			}
 
+			unlock_decision_tooltip = form_roman_empire
+
 			random_owned_controlled_state = {
 				limit = {
 					dockyard > 0
@@ -14711,6 +14705,7 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_POLITICAL FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY FOCUS_FILTER_BALANCE_OF_POWER}
 
 		completion_reward = {
+			unlock_decision_tooltip = form_roman_empire
 			if = {
 				limit = {
 					has_dlc = "La Resistance"					
@@ -15597,7 +15592,7 @@ focus_tree = {
 		icon = GFX_goal_support_fascism
 		prerequisite = { focus = ITA_potential_allies_in_the_balkans focus = ITA_balkan_ambition }
 		mutually_exclusive = { focus = ITA_guarantee_austrian_independence focus = ITA_italy_first }
-		x = 0
+		x = 1
 		y = 1
 		relative_position_id = ITA_potential_allies_in_the_balkans
 		cost = 5
@@ -15948,6 +15943,9 @@ focus_tree = {
 
 	focus = {
 		id = ITA_befriend_japan
+		allow_branch = {
+		always = no 
+		}
 		icon = GFX_focus_chi_collaboration_with_the_japanese
 		prerequisite = { focus = ITA_pact_of_steel focus = ITA_italy_first }
 
@@ -16377,6 +16375,9 @@ focus_tree = {
 
 	focus = {
 		id = ITA_claims_on_turkey_bba
+		allow_branch = {
+        always = no
+    }
 		icon = GFX_focus_generic_attack_turkey
 		prerequisite = { focus = ITA_war_with_greece focus = ITA_befriend_greece }
 		mutually_exclusive = { focus = ITA_befriend_turkey }
@@ -16387,6 +16388,7 @@ focus_tree = {
 		available = {
 			TUR = {
 				owns_state = 342
+
 			}
 		}
 		
@@ -16757,6 +16759,9 @@ focus_tree = {
 
 	focus = {
 		id = ITA_befriend_portugal
+		allow_branch = {
+        always = no
+    }
 		icon = GFX_focus_generic_befriend_portugal
 		prerequisite = { focus = ITA_demand_balearic_islands_bba }
 
@@ -18515,6 +18520,8 @@ focus_tree = {
 
 		allow_branch = {
 			has_dlc = "By Blood Alone"
+			always = no
+
 			if = {
 				limit = {
 					has_game_rule = {
