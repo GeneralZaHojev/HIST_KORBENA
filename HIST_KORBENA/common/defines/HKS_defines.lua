@@ -17,7 +17,12 @@ NDefines_Graphics.NGraphics.MAPICON_GROUP_PASSES = 10
 NDefines.NProduction.CAPITAL_SHIP_MAX_NAV_FACTORIES_PER_LINE = 150
 NDefines.NProduction.DEFAULT_MAX_NAV_FACTORIES_PER_LINE = 150
 NDefines.NProduction.RAILWAY_GUN_MAX_MIL_FACTORIES_PER_LINE = 10
+<<<<<<< Updated upstream
 NDefines.NNavy.CARRIER_STACK_PENALTY = 6
 NDefines.NNavy.NAVAL_MINES_IN_REGION_MAX = 1.0
 NDefines.NOperatives.AGENCY_CREATION_FACTORIES = 0
 NDefines.NOperatives.INTEL_NETWORK_MIN_VP_TO_TARGET = 3
+=======
+NDefines.NOperatives.AGENCY_CREATION_FACTORIES = 0
+NDefines.NOperatives.INTEL_NETWORK_MIN_VP_TO_TARGET = 1
+>>>>>>> Stashed changes
